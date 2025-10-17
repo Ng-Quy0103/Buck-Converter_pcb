@@ -1,0 +1,21 @@
+Removed Pin From Net: NetName=GND Pin=Ct-1
+Removed Pin From Net: NetName=NetCt_2 Pin=Ct-2
+Removed Pin From Net: NetName=Vout Pin=D1-2
+Removed Pin From Net: NetName=Vout Pin=max5035-4
+Removed Member From Class: ClassName=schematic Member=Ct
+Removed Member From Class: ClassName=schematic Member=R?
+Change Component Designator: OldDesignator=Rt NewDesignator=R2
+Added Component: Designator=R3(SM-1206)
+Add component (AddParameter): Name = "Value"; Value = "R1/4W - 1K"; VariantName = "[No Variations]"
+Added Component: Designator=R4(SM-1206)
+Add component (AddParameter): Name = "Value"; Value = "R1/4W - 1K"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC1_1 Pin=D1-2
+Added Pin To Net: NetName=Vout Pin=R3-2
+Added Pin To Net: NetName=GND Pin=R4-1
+Change Net Name : Old Net Name=NetCt_2 New Net Name=Netmax5035_5
+Added Pin To Net: NetName=Netmax5035_4 Pin=max5035-4
+Added Pin To Net: NetName=Netmax5035_4 Pin=R3-1
+Added Pin To Net: NetName=Netmax5035_4 Pin=R4-2
+Added Net: Name=Netmax5035_4
+Added Member To Class: ClassName=schematic Member=Component R3 1k
+Added Member To Class: ClassName=schematic Member=Component R4 1k
